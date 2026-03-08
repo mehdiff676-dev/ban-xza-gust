@@ -10,7 +10,6 @@ import sys
 import traceback
 import warnings
 from flask import Flask, request, jsonify
-from flask_cors import CORS
 import logging
 import os
 
